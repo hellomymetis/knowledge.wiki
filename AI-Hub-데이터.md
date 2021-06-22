@@ -91,3 +91,10 @@
 | 헬스케어 | 질병진단 이미지(안저) | https://aihub.or.kr/aidata/131 |
 | 헬스케어 | 질병진단 이미지(유방암) | https://aihub.or.kr/aidata/7593 |
 | 헬스케어 | 피트니스 자세 이미지 | https://aihub.or.kr/aidata/8051 |
+
+curl https://aihub.or.kr/aihub-data/vision/about | grep 'href="/aidata' | sed 's@.*href="@https://aihub.or.kr@' | sed 's/">//'
+curl https://aihub.or.kr/aihub-data/natural-language/about | grep 'href="/aidata' | sed 's@.*href="@https://aihub.or.kr@' | sed 's/">//'
+curl https://aihub.or.kr/aihub-data/land/about | grep 'href="/aidata' | sed 's@.*href="@https://aihub.or.kr@' | sed 's/">//'
+curl https://aihub.or.kr/aihub-data/safty/about | grep 'href="/aidata' | sed 's@.*href="@https://aihub.or.kr@' | sed 's/">//'
+curl https://aihub.or.kr/aihub-data/autonomous/about | grep 'href="/aidata' | sed 's@.*href="@https://aihub.or.kr@' | sed 's/">//'
+curl https://aihub.or.kr/aihub-data/healthcare/about | grep 'href="/aidata' | sed 's@.*href="@https://aihub.or.kr@' | sed 's/">//'
