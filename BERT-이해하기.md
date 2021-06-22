@@ -1,0 +1,17 @@
+### BERT 개론
+* 솔트룩스 김성현님 강의
+* 1강: https://www.youtube.com/watch?v=qlxrXX5uBoU&t=6s
+  * 워드임베딩
+* 2강: https://www.youtube.com/watch?v=zia49ZyKiX0
+  * 언어모델
+  * RNN --> attention 모델 --> self-attention 모델 --> multi-head self-attention 모델 --> transformer 모델
+    * multi-head attention으로 이루어진 encoder를 여러 층 쌓아서 encoding 수행
+* 3강: https://www.youtube.com/watch?v=riGc8z3YIgQ
+  * BERT: bi-directional transformer로 이루어진 언어모델
+  * 잘 만들어진 BERT pre-trained 언어모델 위에 1개의 classification layer만 부착해서 다양한 NLP task 수행
+
+### BERT 적용 실험 - QnA 문장 유사도 (이진분류기반)
+ * https://github.com/hanxiao/bert-as-service
+ * 중고차 대출시 필요서류 알고 싶습니다. (768차원 임베딩) --> 중고차 대출을 받을려고요. 필요한 서류가 뭔가요? (58점)
+ * sent2vec 10개의 문장 후보 추출 (top10 내에 98% 존재)
+   * sent2vec + bert이진분류 (90점)으로 상승
