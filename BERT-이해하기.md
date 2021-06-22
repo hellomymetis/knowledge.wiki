@@ -9,9 +9,18 @@
 * 3강: https://www.youtube.com/watch?v=riGc8z3YIgQ
   * BERT: bi-directional transformer로 이루어진 언어모델
   * 잘 만들어진 BERT pre-trained 언어모델 위에 1개의 classification layer만 부착해서 다양한 NLP task 수행
+  * pre-train: masked language model과 next sentence prediction 수행
 
 ### BERT 적용 실험 - QnA 문장 유사도 (이진분류기반)
- * https://github.com/hanxiao/bert-as-service
- * 중고차 대출시 필요서류 알고 싶습니다. (768차원 임베딩) --> 중고차 대출을 받을려고요. 필요한 서류가 뭔가요? (58점)
- * sent2vec 10개의 문장 후보 추출 (top10 내에 98% 존재)
-   * sent2vec + bert이진분류 (90점)으로 상승
+* https://github.com/hanxiao/bert-as-service
+* 중고차 대출시 필요서류 알고 싶습니다. (768차원 임베딩) --> 중고차 대출을 받을려고요. 필요한 서류가 뭔가요? (58점)
+* sent2vec 10개의 문장 후보 추출 (top10 내에 98% 존재)
+ * sent2vec + bert이진분류 (90점)으로 상승
+
+### BERT 구현하기
+* pytorch로 구현
+  * https://inhyeokyoo.github.io/project/nlp/bert-issue/
+
+### BERT와 GPT 비교
+* https://inhyeokyoo.github.io/project/nlp/bert-review/#a4--comparison-of-bert-elmo-and-openai-gpt
+![구조비교](https://user-images.githubusercontent.com/47516855/103156160-49709880-47e9-11eb-89e6-886dda9f86ff.png)
