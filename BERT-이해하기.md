@@ -1,4 +1,6 @@
 ### BERT 개론
+* 카카오 정리 글
+  * https://docs.likejazz.com/bert/
 * 솔트룩스 김성현님 강의
 * 1강: https://www.youtube.com/watch?v=qlxrXX5uBoU&t=6s
   * 워드임베딩
@@ -14,6 +16,14 @@
 * BERT 소개 및 챗봇 실습 세미나를 정리
   * https://ai3040.tistory.com/2
 ![bert](https://t1.daumcdn.net/cfile/tistory/9999DB3A5C1B46191A)
+
+* BERT 분해하기 (한글블로그)
+  * https://m.blog.naver.com/antler07/222067358162
+  * https://m.blog.naver.com/antler07/222075635953
+  * https://m.blog.naver.com/antler07/222082909969
+
+## BERT fine-tuning
+* https://m.blog.naver.com/PostView.naver?blogId=antler07&logNo=222066071573
 
 ### BERT 적용 실험 - QnA 문장 유사도 (이진분류기반)
 * https://github.com/hanxiao/bert-as-service
